@@ -1,5 +1,22 @@
 # pstack-claude
 
+> [!IMPORTANT]
+> **Use the official build instead.** Cursor now publishes pstack for Claude Code itself, generated
+> from the same source as the Cursor plugin. This port stays at pstack 0.15.10 and is no longer
+> updated.
+>
+> ```text
+> /plugin marketplace add cursor/plugins
+> /plugin install pstack@cursor-plugins
+> ```
+>
+> If you installed this port, uninstall it first with `/plugin uninstall pstack@pstack-claude`. Both
+> plugins are named `pstack`. Commands keep the same `/pstack:` names. The official build saves model
+> choices to `~/.claude/rules/pstack-models.md`, not `~/.claude/pstack-models.md`, so rerun
+> `/pstack:setup-pstack` after switching. See upstream's
+> [Claude Code adapter](https://github.com/cursor/plugins/blob/main/pstack/docs/harness/claude-code.md)
+> for how it maps Cursor names.
+
 A Claude Code port of [pstack](https://github.com/cursor/plugins/tree/main/pstack), poteto's agent
 workflow plugin for Cursor. Same skills, same playbooks, same principles, same `poteto-agent`.
 
